@@ -1,0 +1,11 @@
+## <Name>
+- **Link:** https://github.com/<owner>/<repo>
+- **Untuk kebutuhan:** <one-line purpose — what need it serves>
+- **Tag:** <comma tags>
+- **Lisensi:** <SPDX>
+- **Status:** Referensi / Dicoba / Dipakai / Ditolak
+- **Verdict keamanan: GOOD|CAUTION|BAD**
+  - **Bukti:** <owner, activity, version/research findings, independent sources — claims vs evidence separated>
+  - **Risiko/Catatan:** <explicit conditions: version floor, local-only bind, trusted download sources, known limitations>
+- **Penilaian:** <short judgment>
+- **Terakhir dicek:** YYYY-MM-DD
