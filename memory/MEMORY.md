@@ -1,4 +1,4 @@
-Sistem catatanGithub di D:/catatanGithub: siang capture cepat ke inbox.md status pending-riset (skill catatanGithub-capture), malam 20.00–23.00 riset keamanan + verdict GOOD/CAUTION/BAD + laporan laporan/YYYY-MM-DD.md (skill catatanGithub-riset, cron 21:00); picu manual: 'tolong buatkan laporan catatan github saya hari ini'.
+Sistem catatanGithub di D:/catatanGithub disinkronkan ke https://github.com/suryaelhadi/catatanGithub.git (berisi repo, skills, memory, installer pasang_ke_hermes.bat). Siang: capture cepat inbox.md pending-riset (catatanGithub-capture). Malam 20-23: riset keamanan GOOD/CAUTION/BAD (catatanGithub-riset, cron 21:00). Setup di PC kantor: git clone ke D:/catatanGithub lalu klik dua kali pasang_ke_hermes.bat untuk pasang skills & memory ke Hermes kantor.
 §
 Hermes terhubung ke Telegram @hermes_suryaelhadi_bot (token+allowlist di .env, gateway default polling); user ingin mencatat GitHub dari Telegram juga.
 §
