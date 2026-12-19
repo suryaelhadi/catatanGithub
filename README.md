@@ -51,6 +51,22 @@ Setiap link repo yang masuk **selalu dicek dulu** apakah sudah pernah dicatat �
 - [VoxCPM](https://github.com/OpenBMB/VoxCPM) — TTS multibahasa + voice cloning (Apache-2.0, ★44,1rb) — [library.md](library.md) · **Verdict: ⚠️ CAUTION** (hanya ≥2.0.3 resmi + safetensors; perbarui dependensi rentan; cloning hanya suara sendiri/izin)
 - [Docling](https://github.com/docling-project/docling) — library parsing dokumen multi-format untuk genom AI/RAG (MIT, ★72rb) — [library.md](library.md) · **Verdict: ⚠️ CAUTION** (versi ≥2.154.0 wajib; seluruh 30 GHSA/CVE telah dipatch; matikan remote fetch untuk dokumen tak tepercaya)
 
+## Sinkronisasi ke PC Kantor / Multi-Mesin
+
+Repositori ini menyimpan catatan, laporan, tools (`_tools/`), seluruh skills (`skills/`), dan memory (`memory/`).
+
+1. **Clone repo ke PC kantor:**
+   ```cmd
+   git clone https://github.com/suryaelhadi/catatanGithub.git D:\catatanGithub
+   ```
+2. **Sinkronkan skills & memory ke Hermes:**
+   - Masuk ke `D:\catatanGithub` dan jalankan:
+     ```cmd
+     pasang_ke_hermes.bat
+     ```
+   - Script akan otomatis menyalin 3 skill (`catatanGithub-capture`, `catatanGithub-riset`, `repo-security-triage`) ke `%LOCALAPPDATA%\hermes\skills\` serta menggabungkan konfigurasi memory ke `%LOCALAPPDATA%\hermes\memories\`.
+3. Buka Hermes di PC kantor. Semua alur capture, riset, dan verifikasi keamanan langsung aktif.
+
 ---
 
-_Terakhir diperbarui: 2026-12-16_
+_Terakhir diperbarui: 2026-12-18_
